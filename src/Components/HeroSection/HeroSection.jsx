@@ -27,11 +27,6 @@ const HeroSection = () => {
               Book a Session
             </button>
             </a>
-            <a href="../../Resume.docx" download>
-            <button className="text-sm sm:text-base px-4 sm:px-6 py-2 sm:py-3 border border-white text-white rounded-full hover:bg-white hover:text-black transition">
-              Resume
-            </button>
-            </a>
           </div>
         </div>
       </div>
